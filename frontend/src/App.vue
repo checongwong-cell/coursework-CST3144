@@ -1,6 +1,5 @@
 <script setup>
 import { ref, computed, onMounted } from 'vue'
-import WeatherApp from './weatherapp.vue'
 
 const API_URL = 'https://m01083489-server.onrender.com'
 
@@ -411,11 +410,10 @@ const sortedLessons = computed(() => {
     </main>
 
     <!-- LESSONS PAGE -->
+    
     <main v-else>
 
-      <WeatherApp />
-
-      <h2>Lessons</h2>
+  <h2>Lessons</h2>
 
       <!-- SEARCH SECTION -->
       <div class="search-section">
